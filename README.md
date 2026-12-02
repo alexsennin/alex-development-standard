@@ -23,6 +23,6 @@ Entrada operativa: [CORE v1.3.2](standards/v1.3.2/CORE.md).
 - [MODEL_PROFILE](profiles/MODEL_PROFILE.md): **escalera de costo** Claude / Gemini (Haiku y Flash para lo simple) y recomendación obligatoria de un modelo y nivel concretos por lote.
 - [BATCH_ROUTING](profiles/BATCH_ROUTING.md): preparación de lotes, prompts neutrales y **auditoría Git-first por PR**.
 - [COLLABORATION](profiles/COLLABORATION.md): Claude Code y Antigravity intercambiables (alternar por cuota o trabajar en paralelo sin divergir).
-- [templates/](templates/): instrucciones cortas para cada proyecto: «planifica», «continúa», «audita», «cierra el día».
+- [templates/](templates/): instrucciones cortas para cada proyecto: «planifica», «continúa», «audita», «cierra el día». Resumen para la persona usuaria: [manual de comandos (PDF)](docs/MANUAL_COMANDOS.pdf).
 
 **Quien planifica hace la recomendación técnica de modelo y nivel; el usuario sólo decide si la acepta y dónde ejecutar.** Los prompts copiables no contienen recomendaciones de modelo, proveedor ni plataforma. La norma ARC v1.3.2 y sus límites de autorización siguen siendo la autoridad; esta operativa no autoriza despliegues.
