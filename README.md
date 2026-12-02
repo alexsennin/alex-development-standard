@@ -6,11 +6,13 @@ Metodología personal de desarrollo mediante vibecoding y agentes.
 
 ## Versión vigente
 - [v1.3.2](standards/v1.3.2/README.md) — **vigente / adopción obligatoria** (2026-10-06)
-- [v1.3.1](standards/v1.3.1/README.md) — histórica
-- [v1.3](standards/v1.3/README.md) — histórica
-- [v1.2](standards/v1.2/README.md) — histórica
-- [v1.1](standards/v1.1/README.md) — histórica
-- [v1.0](standards/v1.0/README.md) — histórica
+- [v1.3.1](https://github.com/alexsennin/alex-development-standard/tree/ab7a3ece982a25216fb1322aca40c264817cd07c/standards/v1.3.1/README.md) — histórica (fuera del árbol actual)
+- [v1.3](https://github.com/alexsennin/alex-development-standard/tree/ab7a3ece982a25216fb1322aca40c264817cd07c/standards/v1.3/README.md) — histórica (fuera del árbol actual)
+- [v1.2](https://github.com/alexsennin/alex-development-standard/tree/ab7a3ece982a25216fb1322aca40c264817cd07c/standards/v1.2/README.md) — histórica (fuera del árbol actual)
+- [v1.1](https://github.com/alexsennin/alex-development-standard/tree/ab7a3ece982a25216fb1322aca40c264817cd07c/standards/v1.1/README.md) — histórica (fuera del árbol actual)
+- [v1.0](https://github.com/alexsennin/alex-development-standard/tree/ab7a3ece982a25216fb1322aca40c264817cd07c/standards/v1.0/README.md) — histórica (fuera del árbol actual)
+
+Las versiones históricas se consultan en el commit enlazado; su resumen está en [CHANGELOG.md](CHANGELOG.md). Sólo la versión vigente vive en `standards/`, para que ningún agente lea por error una norma retirada.
 
 **Independiente del entorno:** ARC se aplica desde Claude Code, Antigravity, Codex o [AXIOM](standards/v1.3.2/AXIOM_RUNTIME.md) (orquestador opcional). Las mismas reglas y validaciones rigen en cada entorno.
 
