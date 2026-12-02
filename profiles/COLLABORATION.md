@@ -23,6 +23,19 @@ PLANIFICADOR, CONSTRUCTOR y AUDITOR son roles, no agentes. Cualquiera de los dos
 7. **Mismas comprobaciones de terminado.** `AGENTS.md` lista los comandos de prueba verificados del proyecto y ambos los usan. «Terminado» significa lo mismo con cualquier modelo.
 8. **Merge y Producción son de la persona usuaria.** Ningún agente hace merge a la rama principal ni despliega sin instrucción explícita («haz merge del PR #N», «despliega en Producción»).
 
+## Órdenes de publicación y despliegue
+
+Ambos agentes interpretan igual estas órdenes; cada `AGENTS.md` las repite con el mecanismo de despliegue propio del proyecto.
+
+| La persona usuaria dice | Qué hace el agente |
+| --- | --- |
+| Nada (trabajo en curso) | Commit + push **automático** a la rama de trabajo autorizada al terminar cada tarea, sin pedir confirmación |
+| «publica», «sube», «haz push» | Lo mismo: commit + push a la rama autorizada, sin preguntar; nunca despliega |
+| «haz merge del PR #N» | Merge a la rama indicada; no despliega |
+| **«despliega en Producción»** | Actualiza el proyecto real con lo necesario para la entrega, por el mecanismo documentado en el proyecto, y verifica después el recorrido afectado |
+
+«Publicar» conserva el sentido de ARC: Git o artefactos, nunca Producción. Así una frase casual no puede desplegar.
+
 ## Instrucciones cortas
 
 Las plantillas de [templates/](../templates/) se copian a `project-methodology/prompts/` de cada proyecto y `AGENTS.md` las enlaza. La persona usuaria sólo escribe:
