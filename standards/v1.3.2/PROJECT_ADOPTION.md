@@ -21,6 +21,7 @@ Si SOURCE_REPO y TARGET_REPO son iguales, detenerse sin modificar nada.
 ```text
 <TARGET_ROOT>/
 ├── AGENTS.md
+├── CLAUDE.md                  # si se usa Claude Code: sólo la línea `@AGENTS.md`
 ├── README.md
 ├── <código/configuración>
 └── project-methodology/
@@ -38,7 +39,7 @@ Si SOURCE_REPO y TARGET_REPO son iguales, detenerse sin modificar nada.
         └── LAYOUTS.md
 ```
 
-`AGENTS.md` permanece en raíz y enlaza a `project-methodology/`. Los documentos de diseño se crean sólo si aplican.
+`AGENTS.md` permanece en raíz y enlaza a `project-methodology/`. Es la única fuente de instrucciones del proyecto: los archivos que exige cada herramienta (por ejemplo `CLAUDE.md`) sólo lo importan, sin duplicar contenido. Los documentos de diseño se crean sólo si aplican.
 
 ## Etapas
 
@@ -47,7 +48,7 @@ Si SOURCE_REPO y TARGET_REPO son iguales, detenerse sin modificar nada.
 3. **Plan de adopción:** definir alcance, archivos, criterios de aceptación, dependencias y política de publicación.
 4. **Contexto mínimo:** crear/adaptar `AGENTS.md` y `project-methodology/` con datos propios; no copiar contenido del estándar.
 5. **Adaptación técnica:** registrar comandos comprobados, pruebas, entornos y despliegue según stack.
-6. **Primera ejecución real:** aplicar v1.3.2 sobre trabajo real del proyecto. Preferir AXIOM para routing automático; si no está instalado/disponible, usar Codex Desktop en compatibilidad manual sin cambiar la metodología.
+6. **Primera ejecución real:** aplicar v1.3.2 sobre trabajo real del proyecto. Usar el entorno de agentes disponible (por ejemplo Claude Code, Antigravity, Codex o AXIOM si está instalado); la metodología no cambia según el entorno.
 7. **Revisión:** comprobar que otro agente puede recuperar contexto y continuar.
 8. **Declaración:** registrar versión adoptada, excepciones y fecha/responsable.
 
@@ -72,7 +73,7 @@ No copiar los documentos normativos del SOURCE_REPO dentro de TARGET_REPO. El pr
 
 - SOURCE_REPO quedó sin modificaciones.
 - TARGET_REPO contiene una única autoridad documental clara.
-- AGENTS.md referencia la metodología y dirige a `project-methodology/`.
+- AGENTS.md referencia la metodología y dirige a `project-methodology/`; cada agente que trabaja en el proyecto lo carga (directamente o mediante importación).
 - STATE refleja presente, TODO criterios verificables y DECISIONS razones duraderas.
 - Actual/objetivo y probado/publicado están separados.
 - Herramientas/comandos/destinos comprobados; secretos fuera.

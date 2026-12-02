@@ -14,5 +14,11 @@ La v1.3.1 definía capability routing pero podía inducir a creer que Codex Desk
 - Perfil económico predeterminado: Codex CLI autenticado con ChatGPT, sin API key.
 - Implementación inicial de AXIOM debe ser secuencial y conservadora; RELEASE automático queda fuera hasta validar routing/ejecución en trabajo real.
 
+## Revisión 2026-12-02 (editorial, sin cambio de versión)
+- AXIOM pasa de «runtime oficial de referencia» a orquestador **opcional** en todos los documentos; ARC es independiente del entorno.
+- Los nombres de modelos salen de la norma y viven sólo en `profiles/MODEL_PROFILE.md`.
+- `AGENTS.md` es la única fuente de instrucciones del proyecto; `CLAUDE.md` sólo lo importa cuando se usa Claude Code.
+- Nuevo perfil operativo `profiles/COLLABORATION.md` para varios agentes (Claude Code + Antigravity).
+
 ## Proyectos reales
 Mundo de Colores, Docencia y Fema continúan como proyectos reales iniciales de adopción/validación.

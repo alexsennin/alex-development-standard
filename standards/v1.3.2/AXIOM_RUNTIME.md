@@ -44,7 +44,7 @@ ROUTER no debe disponer de permisos de escritura. Esto permite usar una capacida
 AXIOM no interpreta `publica`, `push` o `sube` como autorización de Producción. Sólo `despliega en Producción` / `aplica en Producción` o autorización equivalente habilita RELEASE.
 
 ## Modo inicial
-- **AXIOM:** ROUTER puede usar la capacidad económica definida en MODEL_PROFILE (actualmente Luna Bajo), porque su ejecución es aislada y sin escritura.
+- **AXIOM:** ROUTER puede usar la capacidad económica definida en MODEL_PROFILE, porque su ejecución es aislada y sin escritura.
 - **Otros entornos:** Codex y Antigravity usan directamente CORE, TASK_MANAGEMENT y MODEL_PROFILE; no deben replicar automáticamente este flujo AXIOM.
 
 ## Estado de implementación
