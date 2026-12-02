@@ -7,7 +7,7 @@ Las versiones históricas completas están en el commit [`ab7a3ec`](https://gith
 - Nombres de modelos fuera de la norma; viven sólo en `profiles/MODEL_PROFILE.md`.
 - `AGENTS.md` como única fuente de instrucciones; `CLAUDE.md` sólo lo importa.
 - `COLLABORATION.md`: Claude Code y Antigravity intercambiables, commit por tarea en lotes, auditoría cruzada.
-- `templates/`: «planifica», «continúa», «audita» como instrucciones cortas.
+- `templates/`: «planifica», «continúa», «audita» y «cierra el día» como instrucciones cortas.
 - MODEL_PROFILE: escalera de costo (Haiku / Flash para lo simple); CORE: menor capacidad suficiente.
 - Copias de versiones históricas retiradas del árbol.
 

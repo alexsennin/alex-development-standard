@@ -6,7 +6,7 @@ ARC DEVELOPMENT STANDARD **v1.3.2** es la versión vigente y de adopción obliga
 ARC es independiente del entorno. Hoy se trabaja con **Claude Code** y **Antigravity**, intercambiables: [COLLABORATION](profiles/COLLABORATION.md). Modelos y escalera de costo: [MODEL_PROFILE](profiles/MODEL_PROFILE.md).
 
 ## Instrucciones cortas
-En cada proyecto adoptado basta escribir «planifica», «continúa» o «audita» ([plantillas](templates/)).
+En cada proyecto adoptado basta escribir «planifica», «continúa», «audita» o «cierra el día» ([plantillas](templates/)). Una conversación por día: se cierra con «cierra el día» y se empieza con «continúa».
 
 En entornos de selección manual, recomendar un modelo no cambia el selector: la persona usuaria lo elige. No iniciar una sesión interactiva con un modelo de clase ROUTER esperando routing automático.
 

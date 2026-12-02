@@ -2,7 +2,7 @@
 
 **Estado:** extensión operativa opcional (no normativa). **Revisión:** 2026-12-02.  
 **Norma prevalente:** [CORE](../standards/v1.3.2/CORE.md), [ORCHESTRATION](../standards/v1.3.2/ORCHESTRATION_STANDARD.md), [TASK_MANAGEMENT](../standards/v1.3.2/TASK_MANAGEMENT.md), [SESSION_HANDOFF](../standards/v1.3.2/SESSION_HANDOFF.md).  
-**Modelos:** [MODEL_PROFILE](MODEL_PROFILE.md). **Varios agentes:** [COLLABORATION](COLLABORATION.md). **Instrucciones cortas:** [PLANIFICA](../templates/PLANIFICA.md) · [CONTINUA](../templates/CONTINUA.md) · [AUDITA](../templates/AUDITA.md).
+**Modelos:** [MODEL_PROFILE](MODEL_PROFILE.md). **Varios agentes:** [COLLABORATION](COLLABORATION.md). **Instrucciones cortas:** [PLANIFICA](../templates/PLANIFICA.md) · [CONTINUA](../templates/CONTINUA.md) · [AUDITA](../templates/AUDITA.md) · [CIERRA](../templates/CIERRA.md).
 
 ## Objetivo
 

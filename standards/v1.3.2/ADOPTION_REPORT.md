@@ -19,7 +19,7 @@ La v1.3.1 definía capability routing pero podía inducir a creer que Codex Desk
 - Los nombres de modelos salen de la norma y viven sólo en `profiles/MODEL_PROFILE.md`.
 - `AGENTS.md` es la única fuente de instrucciones del proyecto; `CLAUDE.md` sólo lo importa cuando se usa Claude Code.
 - Perfil `profiles/COLLABORATION.md`: Claude Code y Antigravity intercambiables; commit por tarea en ramas de lote; auditoría cruzada.
-- Plantillas `templates/` (PLANIFICA, CONTINUA, AUDITA) para instrucciones cortas.
+- Plantillas `templates/` (PLANIFICA, CONTINUA, AUDITA, CIERRA) para instrucciones cortas.
 - Escalera de costo en MODEL_PROFILE y regla de menor capacidad suficiente en CORE.
 
 ## Proyectos reales

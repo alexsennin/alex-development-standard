@@ -10,7 +10,7 @@ Eres un agente que retoma trabajo que pudo dejar otro agente o modelo. No asumas
 3. Identifica el trabajo en curso, en este orden:
    - una tarea en `TODO.md` marcada «en curso» con una rama `batch/<ID>` asociada;
    - un PR abierto de un lote con tareas sin completar o con correcciones pedidas por la auditoría;
-   - el «siguiente paso» de `PROJECT_STATE.md`.
+   - el «siguiente paso» de `PROJECT_STATE.md` (lo deja ahí el cierre del día anterior).
    Si hay más de un candidato o ninguno es claro, **detente y muestra las opciones**; no elijas por tu cuenta.
 4. Cámbiate a la rama del lote y lee el PR y los últimos commits. Las tareas con commit y marcadas como completadas **no se rehacen**.
 5. Antes de editar, resume en pocas líneas: lote, tareas hechas, tarea que vas a retomar, criterio de aceptación y prueba prevista. Si el lote era de nivel 3–4 o toca datos, permisos o Producción, espera confirmación de la persona usuaria.

@@ -35,7 +35,8 @@ Si SOURCE_REPO y TARGET_REPO son iguales, detenerse sin modificar nada.
     ├── prompts/               # copia sin cambios de templates/ del SOURCE_REPO
     │   ├── PLANIFICA.md
     │   ├── CONTINUA.md
-    │   └── AUDITA.md
+    │   ├── AUDITA.md
+    │   └── CIERRA.md
     └── design/
         ├── DESIGN_SYSTEM.md
         ├── TOKENS.md
@@ -51,7 +52,7 @@ Si SOURCE_REPO y TARGET_REPO son iguales, detenerse sin modificar nada.
 2. **Brechas:** clasificar hechos, propuestas, deuda y documentación obsoleta; ubicar equivalentes a las responsabilidades mínimas.
 3. **Plan de adopción:** definir alcance, archivos, criterios de aceptación, dependencias y política de publicación.
 4. **Contexto mínimo:** crear/adaptar `AGENTS.md` y `project-methodology/` con datos propios; no copiar contenido del estándar.
-5. **Adaptación técnica:** registrar en `AGENTS.md` los comandos de prueba comprobados (los que definen «terminado» para cualquier agente), entornos y despliegue según stack. Copiar `templates/` a `project-methodology/prompts/` y enlazar desde `AGENTS.md` las instrucciones «planifica», «continúa» y «audita».
+5. **Adaptación técnica:** registrar en `AGENTS.md` los comandos de prueba comprobados (los que definen «terminado» para cualquier agente), entornos y despliegue según stack. Copiar `templates/` a `project-methodology/prompts/` y enlazar desde `AGENTS.md` las instrucciones «planifica», «continúa», «audita» y «cierra el día».
 6. **Primera ejecución real:** aplicar v1.3.2 sobre trabajo real del proyecto. Usar el entorno de agentes disponible (por ejemplo Claude Code o Antigravity); la metodología no cambia según el entorno.
 7. **Revisión:** comprobar que otro agente puede recuperar contexto y continuar.
 8. **Declaración:** registrar versión adoptada, excepciones y fecha/responsable.

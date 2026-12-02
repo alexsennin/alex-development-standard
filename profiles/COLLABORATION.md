@@ -21,7 +21,7 @@ PLANIFICADOR, CONSTRUCTOR y AUDITOR son roles, no agentes. Cualquiera de los dos
 5. **Auditoría independiente.** La auditoría la hace preferentemente el otro agente. Si sólo hay uno disponible, puede auditar con otro modelo en una conversación nueva; en nivel 3–4 el PR queda «pendiente de auditoría cruzada» y no se hace merge hasta que lo revise el otro agente. Quedarse sin cuota retrasa el merge de lo delicado; nunca rebaja controles.
 6. **Un escritor por rama.** Los dos agentes nunca trabajan a la vez en la misma rama ni en los mismos archivos. En paralelo: lotes en ramas distintas que no comparten archivos; si comparten contrato o esquema, se ordenan.
 7. **Mismas comprobaciones de terminado.** `AGENTS.md` lista los comandos de prueba verificados del proyecto y ambos los usan. «Terminado» significa lo mismo con cualquier modelo.
-8. **Merge y Producción son de la persona usuaria.** Ningún agente hace merge a la rama principal ni despliega sin instrucción explícita («haz merge del PR #N», «despliega en Producción»).
+8. **Merge y Producción son de la persona usuaria.** Ningún agente hace merge a la rama principal ni despliega sin instrucción explícita («haz merge del PR #N», «cierra el día», «despliega en Producción»).
 
 ## Órdenes de publicación y despliegue
 
@@ -32,6 +32,7 @@ Ambos agentes interpretan igual estas órdenes; cada `AGENTS.md` las repite con 
 | Nada (trabajo en curso) | Commit + push **automático** a la rama de trabajo autorizada al terminar cada tarea, sin pedir confirmación |
 | «publica», «sube», «haz push» | Lo mismo: commit + push a la rama autorizada, sin preguntar; nunca despliega |
 | «haz merge del PR #N» | Merge a la rama indicada; no despliega |
+| «cierra el día» | Audita los PR abiertos, hace merge a `main` de los aprobados según [CIERRA](../templates/CIERRA.md) y deja el estado listo para mañana; no despliega |
 | **«despliega en Producción»** | Actualiza el proyecto real con lo necesario para la entrega, por el mecanismo documentado en el proyecto, y verifica después el recorrido afectado |
 
 «Publicar» conserva el sentido de ARC: Git o artefactos, nunca Producción. Así una frase casual no puede desplegar.
@@ -46,6 +47,11 @@ Las plantillas de [templates/](../templates/) se copian a `project-methodology/p
 | el prompt de ejecución del lote | plantilla A de BATCH_ROUTING | Construir un lote |
 | «continúa» | `CONTINUA.md` | Retomar lo que dejó cualquier agente, sin rehacer lo terminado |
 | «audita» / «audita el PR #N» | `AUDITA.md` | Revisar un lote publicado |
+| «cierra el día» | `CIERRA.md` | Auditar, integrar en `main` y dejar el siguiente paso; después se cierra la conversación |
+
+## Ritmo diario
+
+Una conversación por día de trabajo. Al terminar, «cierra el día» (o «cierra el día y despliega en Producción»). Al día siguiente, conversación nueva en cualquiera de los dos agentes y «continúa»: el contexto sale del repositorio, no del chat anterior.
 
 ## Flujos típicos
 
