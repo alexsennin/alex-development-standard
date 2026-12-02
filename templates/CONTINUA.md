@@ -13,7 +13,18 @@ Eres un agente que retoma trabajo que pudo dejar otro agente o modelo. No asumas
    - el «siguiente paso» de `PROJECT_STATE.md` (lo deja ahí el cierre del día anterior).
    Si hay más de un candidato o ninguno es claro, **detente y muestra las opciones**; no elijas por tu cuenta.
 4. Cámbiate a la rama del lote y lee el PR y los últimos commits. Las tareas con commit y marcadas como completadas **no se rehacen**.
-5. Antes de editar, resume en pocas líneas: lote, tareas hechas, tarea que vas a retomar, criterio de aceptación y prueba prevista. Si el lote era de nivel 3–4 o toca datos, permisos o Producción, espera confirmación de la persona usuaria.
+5. **Antes de editar, entrega a la persona usuaria un resumen de arranque** (breve, sin jerga técnica innecesaria):
+
+   ```text
+   DÓNDE TE QUEDASTE: [fecha y qué se hizo en la última sesión, según PROJECT_STATE, commits y PR]
+   EN CURSO: [lote y tareas: hechas / pendientes; rama y PR]
+   PENDIENTE DE TI: [decisiones, aprobaciones, merges o despliegues que sólo tú puedes dar]
+   ABIERTO SIN ASIGNAR: [PR esperando auditoría, correcciones, bloqueos]
+   PLAN DE HOY: [qué voy a hacer ahora, con criterio de aceptación y prueba prevista]
+   ATENCIÓN: [riesgos, algo desplegado sin verificar, main desactualizado, etc.; omitir si no hay]
+   ```
+
+   Después sigue directamente con el plan si el siguiente paso es único y de nivel 1–2. Si hay varias opciones, o el trabajo es de nivel 3–4 o toca datos, permisos o Producción, termina el resumen con **una sola pregunta** y espera la respuesta.
 6. Continúa con los mismos límites, contratos y criterios de aceptación del lote. Al terminar cada tarea: prueba, commit, push y actualiza su estado en el PR y en `TODO.md`.
 7. Si se acaba tu sesión o tu cuota, lo ya publicado basta para que otro agente siga con esta misma plantilla.
 
