@@ -7,6 +7,8 @@ Objetivo: dejar el día cerrado en un solo proceso (auditar, integrar en `main` 
 
 **La orden «cierra el día» autoriza** auditar los PR abiertos del día y hacer merge a `main` de los que resulten aprobados según las reglas de abajo. **No autoriza desplegar.** Si la misma orden incluye «y despliega en Producción», el despliegue se hace al final con el procedimiento del proyecto.
 
+**Proyectos donde el merge a `main` despliega** (por ejemplo, Vercel publica `main` automáticamente; `AGENTS.md` lo declara): el merge cuenta como despliegue. Sin «… y despliega en Producción», el cierre audita y deja los PR aprobados **listos para merge**, sin integrarlos.
+
 Pregunta sólo lo indispensable: lo que no puedas resolver con estas reglas. No pidas confirmación para lo que ya está autorizado.
 
 ## 1. Recoger el día
