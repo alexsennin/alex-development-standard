@@ -32,6 +32,10 @@ Si SOURCE_REPO y TARGET_REPO son iguales, detenerse sin modificar nada.
     ├── DECISIONS.md
     ├── ENVIRONMENTS.md        # si aplica
     ├── RELEASE_STATE.md       # si aplica
+    ├── prompts/               # copia sin cambios de templates/ del SOURCE_REPO
+    │   ├── PLANIFICA.md
+    │   ├── CONTINUA.md
+    │   └── AUDITA.md
     └── design/
         ├── DESIGN_SYSTEM.md
         ├── TOKENS.md
@@ -47,8 +51,8 @@ Si SOURCE_REPO y TARGET_REPO son iguales, detenerse sin modificar nada.
 2. **Brechas:** clasificar hechos, propuestas, deuda y documentación obsoleta; ubicar equivalentes a las responsabilidades mínimas.
 3. **Plan de adopción:** definir alcance, archivos, criterios de aceptación, dependencias y política de publicación.
 4. **Contexto mínimo:** crear/adaptar `AGENTS.md` y `project-methodology/` con datos propios; no copiar contenido del estándar.
-5. **Adaptación técnica:** registrar comandos comprobados, pruebas, entornos y despliegue según stack.
-6. **Primera ejecución real:** aplicar v1.3.2 sobre trabajo real del proyecto. Usar el entorno de agentes disponible (por ejemplo Claude Code, Antigravity, Codex o AXIOM si está instalado); la metodología no cambia según el entorno.
+5. **Adaptación técnica:** registrar en `AGENTS.md` los comandos de prueba comprobados (los que definen «terminado» para cualquier agente), entornos y despliegue según stack. Copiar `templates/` a `project-methodology/prompts/` y enlazar desde `AGENTS.md` las instrucciones «planifica», «continúa» y «audita».
+6. **Primera ejecución real:** aplicar v1.3.2 sobre trabajo real del proyecto. Usar el entorno de agentes disponible (por ejemplo Claude Code o Antigravity); la metodología no cambia según el entorno.
 7. **Revisión:** comprobar que otro agente puede recuperar contexto y continuar.
 8. **Declaración:** registrar versión adoptada, excepciones y fecha/responsable.
 
@@ -67,7 +71,7 @@ La organización es una convención, no autorización para un refactor funcional
 
 ## Preservación e independencia
 
-No copiar los documentos normativos del SOURCE_REPO dentro de TARGET_REPO. El proyecto consumidor registra únicamente su contexto, estado, arquitectura, tareas, decisiones y diseño propios.
+No copiar los documentos normativos del SOURCE_REPO dentro de TARGET_REPO. Excepción: las plantillas de `templates/`, que son instrucciones operativas y se copian sin cambios. El proyecto consumidor registra únicamente su contexto, estado, arquitectura, tareas, decisiones y diseño propios.
 
 ## Aceptación de adopción
 
@@ -83,4 +87,4 @@ Para un proyecto nuevo sin funcionalidades, documentar “sin implementación”
 
 ## Entrada en operación
 
-Tras declarar la adopción, continuar con la tarea real que motivó la sesión. Si se usa AXIOM, ejecutarlo desde `TARGET_ROOT`; debe detectar el proyecto, leer `AGENTS.md` y aplicar `CORE.md` antes de enrutar. No se exige un proyecto piloto separado. La adopción documental no autoriza modificar SOURCE_REPO ni desplegar Producción.
+Tras declarar la adopción, continuar con la tarea real que motivó la sesión. No se exige un proyecto piloto separado. La adopción documental no autoriza modificar SOURCE_REPO ni desplegar Producción.

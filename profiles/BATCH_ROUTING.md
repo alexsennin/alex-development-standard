@@ -2,11 +2,11 @@
 
 **Estado:** extensión operativa opcional (no normativa). **Revisión:** 2026-12-02.  
 **Norma prevalente:** [CORE](../standards/v1.3.2/CORE.md), [ORCHESTRATION](../standards/v1.3.2/ORCHESTRATION_STANDARD.md), [TASK_MANAGEMENT](../standards/v1.3.2/TASK_MANAGEMENT.md), [SESSION_HANDOFF](../standards/v1.3.2/SESSION_HANDOFF.md).  
-**Modelos y roles:** [MODEL_PROFILE](MODEL_PROFILE.md). **Varios agentes:** [COLLABORATION](COLLABORATION.md).
+**Modelos:** [MODEL_PROFILE](MODEL_PROFILE.md). **Varios agentes:** [COLLABORATION](COLLABORATION.md). **Instrucciones cortas:** [PLANIFICA](../templates/PLANIFICA.md) · [CONTINUA](../templates/CONTINUA.md) · [AUDITA](../templates/AUDITA.md).
 
 ## Objetivo
 
-El ORQUESTADOR revisa el backlog, agrupa tareas compatibles en lotes, **recomienda un modelo y un nivel por lote** (tarjeta para el usuario) y entrega un **prompt neutral** que cualquier agente puede ejecutar. El constructor publica rama, PR y evidencia en GitHub; el auditor revisa **desde GitHub**, no desde el relato del constructor. No requiere AXIOM ni archivos nuevos por lote.
+Quien planifica (cualquier agente, con la instrucción «planifica») revisa el backlog, agrupa tareas compatibles en lotes, **recomienda un modelo y un nivel por lote** (tarjeta para el usuario) y entrega un **prompt neutral** que cualquier agente puede ejecutar. El constructor publica rama, PR y evidencia en GitHub; el auditor revisa **desde GitHub**, no desde el relato del constructor. No requiere archivos nuevos por lote.
 
 ## Tarjeta vs. prompt copiable
 
@@ -17,18 +17,18 @@ El ORQUESTADOR revisa el backlog, agrupa tareas compatibles en lotes, **recomien
 | Recomendación separada para la auditoría | Aceptación, pruebas esperadas, forma de entrega |
 | Riesgos y lugar de ejecución elegido | **Sin** nombres de modelo, proveedor, IDE ni plataforma |
 
-El formato de la tarjeta está en [MODEL_PROFILE](MODEL_PROFILE.md#regla-central-recomendar-no-sólo-ofrecer-opciones).
+El formato de la tarjeta está en [MODEL_PROFILE](MODEL_PROFILE.md#recomendación-por-lote-tarjeta-para-la-persona-usuaria).
 
 ## Algoritmo de preparación de lotes
 
 1. Leer `AGENTS.md`, `PRODUCT_STRATEGY.md` si existe, `project-methodology/TODO.md` y estado vigente. No duplicar tareas.
 2. Clasificar cada tarea por modo, nivel 1–4 y capacidad. Verificar dependencias, autorización, archivos/contratos compartidos y pruebas.
 3. Ordenar por resultado operativo y dependencias. Separar análisis EXPERT si falta contrato o fórmula clara.
-4. Agrupar **3–6 tareas** (hasta 10 si son pequeñas e independientes) con un objetivo verificable por lote. Si sólo algunas tareas exigen capacidad superior, dividir el lote.
-5. Asignar constructor y auditor según [COLLABORATION](COLLABORATION.md) y emitir la tarjeta.
+4. Agrupar **3–6 tareas** (hasta 10 si son pequeñas e independientes) con un objetivo verificable por lote. Si sólo algunas tareas exigen un escalón superior de la [escalera de costo](MODEL_PROFILE.md#escalera-de-costo), dividir el lote para que las simples vayan al modelo económico.
+5. Emitir la tarjeta por lote (modelo + nivel, alternativa en el otro entorno) e indicar qué lotes pueden ir en paralelo según [COLLABORATION](COLLABORATION.md).
 6. La persona usuaria autoriza uno o varios lotes y decide dónde ejecutarlos.
-7. El constructor marca las tareas como «en curso — [agente]» en `TODO.md`, trabaja en la rama `batch/<ID>` y completa el lote sin aprobación rutinaria entre microtareas. Si una tarea se bloquea, documenta la causa y sigue sólo con las independientes y seguras.
-8. CHECK proporcional; registrar en los archivos ARC existentes el lote, estado **pendiente de auditoría**, rama, SHAs, pruebas y bloqueos. Commit, push y **PR** contra la rama base. Si no hay evidencia publicada, declarar «No publicado / no verificable en GitHub» y entregar handoff proporcional.
+7. El constructor marca las tareas como «en curso — [agente]» en `TODO.md`, trabaja en la rama `batch/<ID>` y completa el lote sin aprobación rutinaria entre microtareas. **Al terminar cada tarea: prueba, commit, push y estado actualizado**, para que otro agente pueda retomar con «continúa». Si una tarea se bloquea, documenta la causa y sigue sólo con las independientes y seguras.
+8. CHECK proporcional; registrar en los archivos ARC existentes el lote, estado **pendiente de auditoría**, rama, SHAs, pruebas y bloqueos. Abrir el **PR** contra la rama base en cuanto exista el primer commit y mantener en su descripción el estado de cada tarea. Si no hay evidencia publicada, declarar «No publicado / no verificable en GitHub» y entregar handoff proporcional.
 9. El auditor revisa el PR: diff, commits, contratos y pruebas. Dicta APROBADA / CORRECCIONES / BLOQUEADA por tarea, actualiza el seguimiento y deja la revisión en el PR.
 10. Correcciones acotadas vuelven al mismo constructor y a la misma rama. Dos intentos sin progreso → replanificar o elevar.
 
@@ -62,10 +62,12 @@ evidencia y continúa con trabajo independiente y seguro. Nunca extrapoles
 autorización a datos productivos, operaciones destructivas, migraciones o
 despliegue.
 
+Al terminar cada tarea: pruébala, haz commit y push de batch/[BATCH_ID] y
+actualiza su estado en TODO.md y en el PR (ábrelo contra la rama base con el
+primer commit). Así otro agente puede retomar el lote si esta sesión termina.
 Al cerrar: registra el estado real de cada tarea (pendiente de auditoría),
-pruebas ejecutadas y omitidas, SHAs y bloqueos en el seguimiento ARC; haz
-commit, push de batch/[BATCH_ID] y abre un PR contra la rama base con
-problema, comportamiento final, validación y límites. No consideres aprobada
+pruebas ejecutadas y omitidas y bloqueos; completa el PR con problema,
+comportamiento final, validación y límites. No consideres aprobada
 una tarea sólo por haberla implementado. Termina con «PROMPT DE AUDITORÍA»
 breve que indique el número de PR. Si no pudiste publicar, dilo y adjunta
 el handoff proporcional de ARC.
@@ -76,6 +78,8 @@ el handoff proporcional de ARC.
 **GitHub remoto es la fuente única de verdad compartida.** Los archivos locales son espacio de trabajo y los chats no conservan estado autoritativo. Publicar en GitHub **no equivale** a desplegar ni lo autoriza.
 
 ### B1. Prompt breve de auditoría
+
+En proyectos con las plantillas instaladas basta escribir «audita el PR #N» ([AUDITA](../templates/AUDITA.md)). Sin plantillas:
 
 ```text
 ARC — REVISIÓN DE LOTE

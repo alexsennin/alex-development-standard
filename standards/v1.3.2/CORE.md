@@ -1,6 +1,6 @@
 # ARC CORE — contrato operativo v1.3.2
 
-Este documento es la entrada normativa mínima para ejecución cotidiana. **ARC es independiente del entorno de ejecución**: Codex, Antigravity o AXIOM aplican las mismas reglas. AXIOM es un orquestador opcional, no un requisito. Resume reglas que deben estar presentes en contexto sin cargar todo el Standard. Los documentos especializados amplían estas reglas cuando el modo o efecto lo exige.
+Este documento es la entrada normativa mínima para ejecución cotidiana. **ARC es independiente del entorno de ejecución**: Claude Code, Antigravity o cualquier agente capaz de respetar este contrato aplican las mismas reglas. Resume reglas que deben estar presentes en contexto sin cargar todo el Standard. Los documentos especializados amplían estas reglas cuando el modo o efecto lo exige.
 
 ## 1. Autoridad
 - Usuario + `AGENTS.md` autorizado definen intención, alcance, destino y límites.
@@ -18,8 +18,8 @@ Empezar con el mínimo suficiente y ampliar por evidencia. No releer documentos 
 
 ## 4. Routing
 - Evaluar modo, nivel y capacidad antes de recomendar modelo; consultar el perfil operativo no normativo en `profiles/MODEL_PROFILE.md` y la recomendación por tarea en `TASK_MANAGEMENT.md`.
-- En **Codex** y **Antigravity**, el modelo se selecciona con las opciones reales del entorno; recomendar un modelo no cambia automáticamente el selector.
-- En **AXIOM**, si se usa, el runtime puede hacer routing automático según su contrato opcional.
+- El modelo se selecciona con las opciones reales del entorno; recomendar un modelo no cambia automáticamente el selector.
+- **Menor capacidad suficiente:** cambios simples y bien especificados van al modelo más económico del perfil; un modelo superior se justifica por incertidumbre, riesgo o un fallo previo, no por costumbre.
 - PATCH/Nivel 1 inequívoco puede ir directo a FOCUSED.
 - Incertidumbre de causa/arquitectura → EXPERT.
 - Señales de auth, permisos/RLS, secretos, pagos, migraciones/schema, datos existentes, borrados, DNS, infraestructura, Producción, contratos entre servicios o escrituras masivas/destructivas → **EXPERT obligatorio antes de editar**.
@@ -40,8 +40,8 @@ Descomponer trabajo complejo en unidades de comportamiento verificables, no por 
 - RELEASE verifica el entorno después de desplegar.
 
 ## Entorno de ejecución
-- **Normativa independiente de herramientas:** ARC se aplica en Codex, Antigravity o cualquier entorno capaz de respetar su contrato, independientemente del proveedor del modelo.
-- **Orquestación opcional:** [AXIOM_RUNTIME.md](AXIOM_RUNTIME.md) define exclusivamente la implementación de AXIOM y no condiciona el uso de ARC.
+- **Normativa independiente de herramientas:** ARC se aplica en Claude Code, Antigravity o cualquier entorno capaz de respetar su contrato, independientemente del proveedor del modelo.
+- **Colaboración entre agentes:** [COLLABORATION](../../profiles/COLLABORATION.md) define cómo alternar o trabajar en paralelo sin divergir.
 - Las políticas de autorización, pruebas, gestión de tareas y RELEASE son idénticas en todos los entornos.
 - La disponibilidad, las cuotas y el método de facturación dependen de cada plataforma; no inferirlos del Standard.
 

@@ -97,12 +97,12 @@ La autorización del usuario se aplica a **qué** se hace y **dónde**, no a cad
 
 ## Entornos de ejecución
 
-El Standard no depende de ningún entorno. Cualquier agente o runtime que respete este contrato puede orquestar.
+El Standard no depende de ningún entorno. Cualquier agente que respete este contrato puede planificar, construir o auditar.
 
 - **Selección manual (aplicaciones de agentes e IDE):** el orquestador recomienda capacidad, modelo y nivel de razonamiento según el perfil vigente; la persona usuaria selecciona el modelo en el entorno. Recomendar un modelo no cambia el selector.
-- **Runtime automático opcional:** un runtime como AXIOM puede ejecutar ROUTER → EXPERT/FRONTIER → FOCUSED/ADVANCED → validación seleccionando modelo por actividad, según su propio contrato en [AXIOM_RUNTIME.md](AXIOM_RUNTIME.md).
+- **Subagentes:** si el entorno permite lanzar subagentes con otro modelo, el orquestador puede delegar microtareas acotadas a un modelo más económico dentro del alcance autorizado.
 
-Una capacidad ROUTER económica sólo es apropiada cuando se ejecuta aislada y sin escritura, como dentro de un runtime. No iniciar una sesión interactiva normal con un modelo de clase ROUTER esperando que haga routing automático: empezar por FOCUSED o superior según la tarea.
+No iniciar una sesión interactiva normal con un modelo de clase ROUTER esperando que haga routing automático: empezar por FOCUSED o superior según la tarea.
 
 Los nombres concretos de modelos viven en [MODEL_PROFILE.md](../../profiles/MODEL_PROFILE.md); la colaboración entre varios agentes en los mismos repositorios, en [COLLABORATION.md](../../profiles/COLLABORATION.md).
 

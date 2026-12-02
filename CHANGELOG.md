@@ -3,10 +3,12 @@
 Las versiones históricas completas están en el commit [`ab7a3ec`](https://github.com/alexsennin/alex-development-standard/tree/ab7a3ece982a25216fb1322aca40c264817cd07c/standards). Sólo la versión vigente vive en `standards/`.
 
 ## v1.3.2 — revisión 2026-12-02 (editorial)
-- AXIOM es orquestador **opcional** en todos los documentos; ARC es independiente del entorno.
+- **AXIOM se retira** (no se usaba: el trabajo se hace desde apps de escritorio con relevo manual, que también sirve de revisión).
 - Nombres de modelos fuera de la norma; viven sólo en `profiles/MODEL_PROFILE.md`.
 - `AGENTS.md` como única fuente de instrucciones; `CLAUDE.md` sólo lo importa.
-- Perfiles: roles ORQUESTADOR/CONSTRUCTOR/AUDITOR, modelos Claude, auditoría por PR y `COLLABORATION.md` (Claude Code + Antigravity).
+- `COLLABORATION.md`: Claude Code y Antigravity intercambiables, commit por tarea en lotes, auditoría cruzada.
+- `templates/`: «planifica», «continúa», «audita» como instrucciones cortas.
+- MODEL_PROFILE: escalera de costo (Haiku / Flash para lo simple); CORE: menor capacidad suficiente.
 - Copias de versiones históricas retiradas del árbol.
 
 ## v1.3.2 — 2026-10-06
