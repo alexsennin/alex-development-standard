@@ -95,16 +95,16 @@ La autorización del usuario se aplica a **qué** se hace y **dónde**, no a cad
 
 `SYSTEM` sigue separado de `RELEASE`. `CHECK` sigue siendo el punto natural de consolidación.
 
-## Runtime automático y compatibilidad manual
+## Entornos de ejecución
 
-**AXIOM — Development Orchestration Runtime** es el runtime oficial de referencia del Standard. AXIOM ejecuta Codex CLI como motor de trabajo y selecciona automáticamente modelo y reasoning por actividad según el MODEL_PROFILE.
+El Standard no depende de ningún entorno. Cualquier agente que respete este contrato puede planificar, construir o auditar.
 
-- **AXIOM / automático:** el usuario expresa intención y, cuando corresponde, aprueba una o varias fases. AXIOM ejecuta ROUTER → EXPERT/FRONTIER → FOCUSED/ADVANCED → validación sin pedir cambios manuales de modelo.
-- **Codex Desktop / compatibilidad:** el mismo Standard puede aplicarse manualmente. El modelo inicial recomendado es FOCUSED (actualmente Luna Alto); el agente pide cambios manuales de modelo cuando necesita otra capacidad.
+- **Selección manual (aplicaciones de agentes e IDE):** el orquestador recomienda capacidad, modelo y nivel de razonamiento según el perfil vigente; la persona usuaria selecciona el modelo en el entorno. Recomendar un modelo no cambia el selector.
+- **Subagentes:** si el entorno permite lanzar subagentes con otro modelo, el orquestador puede delegar microtareas acotadas a un modelo más económico dentro del alcance autorizado.
 
-El rol ROUTER con Luna Bajo es apropiado dentro de AXIOM porque esa ejecución está acotada a clasificación estructurada. **No se recomienda iniciar una sesión normal de Codex Desktop con Luna Bajo esperando que realice routing automático.**
+No iniciar una sesión interactiva normal con un modelo de clase ROUTER esperando que haga routing automático: empezar por FOCUSED o superior según la tarea.
 
-Ver [AXIOM_RUNTIME.md](AXIOM_RUNTIME.md).
+Los nombres concretos de modelos viven en [MODEL_PROFILE.md](../../profiles/MODEL_PROFILE.md); la colaboración entre varios agentes en los mismos repositorios, en [COLLABORATION.md](../../profiles/COLLABORATION.md).
 
 ## Contenido no confiable
 

@@ -6,19 +6,23 @@ Metodología personal de desarrollo mediante vibecoding y agentes.
 
 ## Versión vigente
 - [v1.3.2](standards/v1.3.2/README.md) — **vigente / adopción obligatoria** (2026-10-06)
-- [v1.3.1](standards/v1.3.1/README.md) — histórica
-- [v1.3](standards/v1.3/README.md) — histórica
-- [v1.2](standards/v1.2/README.md) — histórica
-- [v1.1](standards/v1.1/README.md) — histórica
-- [v1.0](standards/v1.0/README.md) — histórica
+- [v1.3.1](https://github.com/alexsennin/alex-development-standard/tree/ab7a3ece982a25216fb1322aca40c264817cd07c/standards/v1.3.1/README.md) — histórica (fuera del árbol actual)
+- [v1.3](https://github.com/alexsennin/alex-development-standard/tree/ab7a3ece982a25216fb1322aca40c264817cd07c/standards/v1.3/README.md) — histórica (fuera del árbol actual)
+- [v1.2](https://github.com/alexsennin/alex-development-standard/tree/ab7a3ece982a25216fb1322aca40c264817cd07c/standards/v1.2/README.md) — histórica (fuera del árbol actual)
+- [v1.1](https://github.com/alexsennin/alex-development-standard/tree/ab7a3ece982a25216fb1322aca40c264817cd07c/standards/v1.1/README.md) — histórica (fuera del árbol actual)
+- [v1.0](https://github.com/alexsennin/alex-development-standard/tree/ab7a3ece982a25216fb1322aca40c264817cd07c/standards/v1.0/README.md) — histórica (fuera del árbol actual)
 
-**Independiente del entorno:** ARC se aplica desde Codex, Antigravity o [AXIOM](standards/v1.3.2/AXIOM_RUNTIME.md) (orquestador opcional). Las mismas reglas y validaciones rigen en cada entorno.
+Las versiones históricas se consultan en el commit enlazado; su resumen está en [CHANGELOG.md](CHANGELOG.md). Sólo la versión vigente vive en `standards/`, para que ningún agente lea por error una norma retirada.
+
+**Independiente del entorno:** ARC se aplica desde Claude Code, Antigravity o cualquier agente capaz de respetar su contrato. Las mismas reglas y validaciones rigen en cada entorno.
 
 Entrada operativa: [CORE v1.3.2](standards/v1.3.2/CORE.md).
 
-## Operación con modelos y lotes (no normativa)
+## Operación con agentes, modelos y lotes (no normativa)
 
-- [MODEL_PROFILE — catálogo completo de 7 modelos](profiles/MODEL_PROFILE.md): GPT-6 Luna, GPT-6.1 Terra, GPT-6.1 Sol, GPT-6 Astra, Gemini 3.8 Flash, Gemini 4 Hydrogen y Gemini 4 Argon. **Recomendación obligatoria de un modelo concreto y su nivel de pensamiento por cada lote**, con alternativa y motivo, visibles **sólo para el usuario**.
-- [BATCH_ROUTING — lotes de ejecución y prompts de ida/vuelta](profiles/BATCH_ROUTING.md): planificación por dependencias, recomendación explícita de modelo + nivel por lote, trabajos compatibles y **auditoría Git-first**: retorno breve cuando el lote, la rama y las evidencias están publicados en GitHub; handoff extendido sólo si falta acceso. Prompts neutrales y eficiencia por tarea aprobada.
+- [MODEL_PROFILE](profiles/MODEL_PROFILE.md): **escalera de costo** Claude / Gemini (Haiku y Flash para lo simple) y recomendación obligatoria de un modelo y nivel concretos por lote.
+- [BATCH_ROUTING](profiles/BATCH_ROUTING.md): preparación de lotes, prompts neutrales y **auditoría Git-first por PR**.
+- [COLLABORATION](profiles/COLLABORATION.md): Claude Code y Antigravity intercambiables (alternar por cuota o trabajar en paralelo sin divergir).
+- [templates/](templates/): instrucciones cortas para cada proyecto: «planifica», «continúa», «audita», «cierra el día». Resumen para la persona usuaria: [manual de comandos (PDF)](docs/MANUAL_COMANDOS.pdf).
 
-**SOL hace la recomendación técnica concreta de modelo y pensamiento; el usuario sólo decide si la acepta y selecciona manualmente el entorno disponible.** Los prompts copiables de ejecución y auditoría **no contienen** recomendaciones de modelo, proveedor ni plataforma. La norma ARC v1.3.2 y sus límites de autorización siguen siendo la autoridad; esta operativa es opcional, no exige AXIOM ni autoriza despliegues.
+**Quien planifica hace la recomendación técnica de modelo y nivel; el usuario sólo decide si la acepta y dónde ejecutar.** Los prompts copiables no contienen recomendaciones de modelo, proveedor ni plataforma. La norma ARC v1.3.2 y sus límites de autorización siguen siendo la autoridad; esta operativa no autoriza despliegues.

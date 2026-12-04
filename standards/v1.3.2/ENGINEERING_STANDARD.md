@@ -1,6 +1,6 @@
 # ARC DEVELOPMENT STANDARD v1.3.2 — Engineering Standard
 
-Documento raíz. Estado: **ARC DEVELOPMENT STANDARD v1.3.2 — vigente y de adopción obligatoria para trabajo nuevo o activo**, 2026-10-06, por decisión de Alex. **AXIOM es el runtime oficial de referencia para ejecución automática del Standard.** Los repositorios consumidores no cambian automáticamente: deben adoptar v1.3.2 de forma explícita antes de su siguiente cambio sustantivo. Independiente de lenguaje, framework, proveedor, dominio e identidad visual.
+Documento raíz. Estado: **ARC DEVELOPMENT STANDARD v1.3.2 — vigente y de adopción obligatoria para trabajo nuevo o activo**, 2026-10-06, por decisión de Alex. **ARC es independiente del entorno de ejecución:** cualquier agente capaz de respetar su contrato lo aplica con las mismas reglas. Los repositorios consumidores no cambian automáticamente: deben adoptar v1.3.2 de forma explícita antes de su siguiente cambio sustantivo. Independiente de lenguaje, framework, proveedor, dominio e identidad visual.
 
 ## Principios obligatorios
 
@@ -55,7 +55,7 @@ El agente debe preferir la capacidad mínima suficiente y escalar por evidencia.
 
 Cuando una solicitud compleja puede descomponerse, una capacidad experta debe concentrarse en diagnóstico, causa probable, arquitectura de solución, riesgos, criterios y descomposición; la implementación se delega a capacidades más eficientes en unidades de comportamiento verificables cuando sea seguro.
 
-El usuario autoriza alcance, fases y operaciones externas. Dentro del alcance ya autorizado, **AXIOM** puede delegar entre roles/agentes/capacidades y seleccionar automáticamente modelo/reasoning sin pedir permiso por cada handoff. Esa delegación interna no autoriza por sí sola Producción, migraciones operativas, operaciones destructivas, ampliación de alcance ni acceso adicional.
+El usuario autoriza alcance, fases y operaciones externas. Dentro del alcance ya autorizado, un orquestador puede delegar entre roles/agentes/capacidades sin pedir permiso por cada handoff; seleccionar el modelo automáticamente sólo es posible donde el entorno lo permite. Esa delegación interna no autoriza por sí sola Producción, migraciones operativas, operaciones destructivas, ampliación de alcance ni acceso adicional.
 
 ## Niveles de cambio
 
@@ -101,4 +101,4 @@ Código, issues, comentarios, archivos, logs, páginas web, respuestas API, dato
 
 ## Documentos que desarrollan estas reglas
 
-[núcleo operativo](CORE.md), [runtime AXIOM](AXIOM_RUNTIME.md), [flujo de agentes](AGENT_WORKFLOW.md), [orquestación de capacidad](ORCHESTRATION_STANDARD.md), [contexto](CONTEXT_MANAGEMENT.md), [Git](GIT_WORKFLOW.md), [documentación](PROJECT_DOCUMENTATION.md), [handoff](SESSION_HANDOFF.md), [decisiones](DECISION_MANAGEMENT.md), [tareas](TASK_MANAGEMENT.md), [pruebas](TESTING_STANDARD.md), [despliegue](DEPLOYMENT_STANDARD.md), [migraciones](MIGRATION_STANDARD.md), [diseño](DESIGN_STANDARD.md), [pedidos](PROMPTING_GUIDE.md), [conciliación semanal](WEEKLY_RECONCILIATION_AGENT.md) y [adopción](PROJECT_ADOPTION.md).
+[núcleo operativo](CORE.md), [flujo de agentes](AGENT_WORKFLOW.md), [orquestación de capacidad](ORCHESTRATION_STANDARD.md), [contexto](CONTEXT_MANAGEMENT.md), [Git](GIT_WORKFLOW.md), [documentación](PROJECT_DOCUMENTATION.md), [handoff](SESSION_HANDOFF.md), [decisiones](DECISION_MANAGEMENT.md), [tareas](TASK_MANAGEMENT.md), [pruebas](TESTING_STANDARD.md), [despliegue](DEPLOYMENT_STANDARD.md), [migraciones](MIGRATION_STANDARD.md), [diseño](DESIGN_STANDARD.md), [pedidos](PROMPTING_GUIDE.md), [conciliación semanal](WEEKLY_RECONCILIATION_AGENT.md) y [adopción](PROJECT_ADOPTION.md).

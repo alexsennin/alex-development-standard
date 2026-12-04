@@ -2,22 +2,21 @@
 
 ARC DEVELOPMENT STANDARD **v1.3.2** es la versión vigente y de adopción obligatoria para trabajo nuevo o activo.
 
-## Runtime recomendado
-**AXIOM + Codex CLI** es la ruta oficial para aplicar capability routing automáticamente. AXIOM se ejecuta desde el directorio del proyecto y coordina modelos sin que el usuario opere el selector.
+## Entornos
+ARC es independiente del entorno. Hoy se trabaja con **Claude Code** y **Antigravity**, intercambiables: [COLLABORATION](profiles/COLLABORATION.md). Modelos y escalera de costo: [MODEL_PROFILE](profiles/MODEL_PROFILE.md).
 
-Codex CLI debe iniciar sesión con la cuenta de ChatGPT para el perfil económico predeterminado. En ese modo, el consumo utiliza la cuota de Codex del plan; no se configura una API key por defecto.
+## Instrucciones cortas
+En cada proyecto adoptado basta escribir «planifica», «continúa», «audita» o «cierra el día» ([plantillas](templates/)). Una conversación por día: se cierra con «cierra el día» y se empieza con «continúa».
 
-## Compatibilidad
-Codex Desktop sigue siendo válido, pero el routing es manual. Iniciar con FOCUSED/Luna Alto; no usar Luna Bajo como modelo inicial esperando cambios automáticos.
+En entornos de selección manual, recomendar un modelo no cambia el selector: la persona usuaria lo elige. No iniciar una sesión interactiva con un modelo de clase ROUTER esperando routing automático.
 
 ## Adopción
 1. SOURCE_VERSION = `standards/v1.3.2/`.
-2. Leer `CORE.md` y `AXIOM_RUNTIME.md`.
+2. Leer `CORE.md`.
 3. Confirmar TARGET_REPO/TARGET_ROOT/rama/estado Git.
-4. Leer `AGENTS.md` del proyecto.
-5. Adoptar v1.3.2 antes del siguiente cambio sustantivo.
-
-Proyectos reales iniciales: **Mundo de Colores, Docencia y Fema**.
+4. Leer `AGENTS.md` del proyecto. Si se usa Claude Code, el proyecto tiene un `CLAUDE.md` con sólo `@AGENTS.md`.
+5. Copiar `templates/` a `project-methodology/prompts/` y enlazarlas desde `AGENTS.md`.
+6. Adoptar v1.3.2 antes del siguiente cambio sustantivo.
 
 ## Producción
-AXIOM no autoriza Producción por `publica`, `push` o `sube`. Sólo una instrucción explícita de desplegar/aplicar en Producción habilita RELEASE.
+Ningún agente interpreta `publica`, `push` o `sube` como autorización de Producción. Sólo una instrucción explícita de desplegar/aplicar en Producción habilita RELEASE.
